@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Aryaman</h1>
+<h3 align="center">Backend Engineer | Java & Distributed Systems</h3>
 
-<!--
-**aryaman-gandhi02/aryaman-gandhi02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Building reliable backend services with a focus on performance, correctness, and clean design.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 What I work with
+- **Languages:** Java
+- **Frameworks:** Spring Boot
+- **Backend:** REST APIs, SQL, Redis
+- **Systems:** Distributed systems, event-driven architecture
+- **Tools:** Git, Docker, Linux
+- **Domain:** Financial / payment systems
+
+---
+
+### 📌 Featured Projects
+
+
+---
+
+### 📫 Connect
+- **LinkedIn:** [Aryaman Gandhi](https://www.linkedin.com/in/aryaman-gandhi-708079229/)
+- **Email:** [aryamangandhi02@gmail.com](mailto:aryamangandhi02@gmail.com)
